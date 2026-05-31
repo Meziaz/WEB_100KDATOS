@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="InvoiceSystem.API/InvoiceSystem.API.csproj" />
+  <Project Path="InvoiceSystem.Application/InvoiceSystem.Application.csproj" />
+  <Project Path="InvoiceSystem.Domain/InvoiceSystem.Domain.csproj" />
+  <Project Path="InvoiceSystem.Infrastructure/InvoiceSystem.Infrastructure.csproj" />
+</Solution>
